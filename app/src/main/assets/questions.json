@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "Какой язык программирования является основным для Android-разработки с Jetpack Compose?",
+    "options": ["Swift", "Kotlin", "Ruby", "PHP"],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Какой архитектурный паттерн рекомендуется для разделения UI и бизнес-логики?",
+    "options": ["MVVM", "Singleton", "Spaghetti", "TCP/IP"],
+    "correctIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Какой компонент Jetpack сохраняет данные при повороте экрана?",
+    "options": ["Intent", "Toast", "ViewModel", "Manifest"],
+    "correctIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "В каком формате хранятся вопросы в нашем приложении?",
+    "options": ["XML", "CSV", "JSON", "YAML"],
+    "correctIndex": 2
+  },
+  {
+    "id": 5,
+    "question": "Какой инструмент используется для контроля версий кода?",
+    "options": ["Figma", "Git", "Postman", "Room"],
+    "correctIndex": 1
+  }
+]
